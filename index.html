@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="焼肉牛皇 大阪福島 — 気楽上質。内閣総理大臣賞受賞の宮崎牛赤身を、和モダンな空間で。デート・記念日・会食に。">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta property="og:title" content="焼肉牛皇 大阪福島 | 気楽上質。">
+  <meta property="og:description" content="内閣総理大臣賞受賞の宮崎牛赤身専門店。高級店より気楽に、大衆店より上質に。大阪・福島で特別な焼肉の時間を。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.png">
+  <title>焼肉牛皇 大阪福島 | 気楽上質。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #FAF7F2;
+      --color-bg-warm: #F3EDE4;
+      --color-bg-white: #FFFFFF;
+      --color-bg-dark: #1C1814;
+      --color-bg-elevated: #F3EDE4;
+      --color-bg-card: #FFFFFF;
+      --color-text: #2A2420;
+      --color-text-muted: #6B5E54;
+      --color-text-on-dark: #FAF7F2;
+      --color-accent: #B8924A;
+      --color-accent-hover: #C9A35A;
+      --color-accent-sub: #8B7355;
+      --color-accent-light: #F5E6C8;
+      --color-border: rgba(184, 146, 74, 0.22);
+      --shadow-soft: 0 8px 32px rgba(42, 36, 32, 0.08);
+      --shadow-card: 0 12px 40px rgba(42, 36, 32, 0.12);
+      --radius: 8px;
+
+      --font-serif: 'Noto Serif JP', serif;
+      --font-sans: 'Noto Sans JP', sans-serif;
+
+      --container-sm: 480px;
+      --container-md: 768px;
+      --container-lg: 1200px;
+
+      --section-padding: 56px;
+      --header-height: 72px;
+
+      --img-hero: url('images/hero.png');
+    }
+
+    @media (min-width: 768px) {
+      :root {
+        --section-padding: 80px;
+        --header-height: 80px;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: light;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-weight: 300;
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-sm);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        max-width: var(--container-md);
+        padding: 0 32px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        max-width: var(--container-lg);
+      }
+    }
+
+    .section {
+      padding: var(--section-padding) 0;
+    }
+
+    .section-label {
+      font-family: var(--font-serif);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      color: var(--color-accent);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+
+    .section-divider {
+      width: 48px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--color-accent), transparent);
+      margin-bottom: 20px;
+    }
+
+    .section-header--center {
+      text-align: center;
+    }
+
+    .section-header--center .section-divider {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-header--center .section-lead {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-lead {
+      color: var(--color-text-muted);
+      font-size: 14px;
+      line-height: 2;
+      max-width: 520px;
+    }
+
+    .section-lead strong {
+      color: var(--color-text);
+      font-weight: 500;
+    }
+
+    .img-bright {
+      filter: brightness(1.06) saturate(1.05);
+    }
+
+    .img-interior {
+      filter: brightness(1.1) contrast(1.04) saturate(1.08);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 28px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      border-radius: var(--radius);
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--color-accent);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(184, 146, 74, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--color-accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(184, 146, 74, 0.45);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--color-border);
+      color: var(--color-text);
+      background: var(--color-bg-white);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+      background: var(--color-accent-light);
+    }
+
+    .btn-outline--light {
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      color: #fff;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-outline--light:hover {
+      border-color: #fff;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-lg {
+      min-height: 56px;
+      padding: 16px 40px;
+      font-size: 15px;
+    }
+
+    .btn-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Header */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--header-height);
+      display: flex;
+      align-items: center;
+      transition: background 0.4s ease, backdrop-filter 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .header .header__nav a {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .header.is-scrolled {
+      background: rgba(250, 247, 242, 0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(42, 36, 32, 0.08);
+    }
+
+    .header.is-scrolled .header__nav a {
+      color: var(--color-text-muted);
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: var(--container-lg);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .header__logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .header__logo img {
+      height: 52px;
+      width: auto;
+      display: block;
+      background: #fff;
+      padding: 4px 8px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .header__nav {
+      display: none;
+      gap: 32px;
+    }
+
+    .header__nav a {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      transition: color 0.3s;
+    }
+
+    .header__nav a:hover,
+    .header.is-scrolled .header__nav a:hover {
+      color: var(--color-accent);
+    }
+
+    .header__cta .btn {
+      min-height: 40px;
+      padding: 8px 20px;
+      font-size: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .header__inner {
+        padding: 0 32px;
+      }
+
+      .header__logo img {
+        height: 64px;
+        padding: 6px 12px;
+      }
+
+      .header__nav {
+        display: flex;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      background-image: var(--img-hero);
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      animation: heroZoom 20s ease-out forwards;
+    }
+
+    @keyframes heroZoom {
+      to { transform: scale(1); }
+    }
+
+    .hero__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(28, 24, 20, 0.15) 0%,
+        rgba(28, 24, 20, 0.25) 45%,
+        rgba(28, 24, 20, 0.55) 75%,
+        rgba(28, 24, 20, 0.72) 100%
+      );
+    }
+
+    .hero__content {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: var(--container-lg);
+      margin: 0 auto;
+      padding: calc(var(--header-height) + 40px) 20px 80px;
+      color: var(--color-text-on-dark);
+    }
+
+    .hero__catch {
+      font-family: var(--font-serif);
+      font-size: clamp(40px, 12vw, 72px);
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      line-height: 1.3;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero__sub {
+      font-size: clamp(14px, 3.5vw, 18px);
+      color: rgba(250, 247, 242, 0.88);
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+      line-height: 2;
+    }
+
+    .hero__budget {
+      display: inline-block;
+      font-size: 13px;
+      color: var(--color-accent-light);
+      background: rgba(184, 146, 74, 0.25);
+      border: 1px solid rgba(245, 230, 200, 0.4);
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 32px;
+      letter-spacing: 0.08em;
+    }
+
+    .hero__pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .hero__pillar {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      padding: 8px 14px;
+      border-radius: 100px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(4px);
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero__scroll {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(250, 247, 242, 0.7);
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      animation: scrollBounce 2s ease-in-out infinite;
+    }
+
+    .hero__scroll-line {
+      width: 2px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--color-accent), transparent);
+      border-radius: 2px;
+    }
+
+    /* Concept Bar */
+    .concept-bar {
+      background: var(--color-bg-white);
+      padding: 32px 20px;
+      border-bottom: 1px solid rgba(42, 36, 32, 0.06);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .concept-bar__grid {
+      display: grid;
+      gap: 20px;
+      max-width: var(--container-lg);
+      margin: 0 auto;
+    }
+
+    .concept-bar__item {
+      text-align: center;
+      padding: 20px 16px;
+      border-radius: var(--radius);
+      background: var(--color-bg);
+      border: 1px solid rgba(42, 36, 32, 0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .concept-bar__item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .concept-bar__icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+      line-height: 1;
+    }
+
+    .concept-bar__title {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+      color: var(--color-text);
+    }
+
+    .concept-bar__desc {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+    }
+
+    @media (min-width: 768px) {
+      .concept-bar {
+        padding: 40px 32px;
+      }
+
+      .concept-bar__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    @keyframes scrollBounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    @media (min-width: 768px) {
+      .hero__content {
+        padding: calc(var(--header-height) + 60px) 32px 100px;
+      }
+    }
+
+    /* About */
+    .about {
+      background: var(--color-bg-warm);
+    }
+
+    .about__grid {
+      display: grid;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+    }
+
+    .about__accent {
+      display: none;
+      font-family: var(--font-serif);
+      font-size: 14px;
+      letter-spacing: 0.3em;
+      color: var(--color-accent);
+      writing-mode: vertical-rl;
+      position: absolute;
+      left: -8px;
+      top: 0;
+      opacity: 0.5;
+    }
+
+    .about__text p {
+      color: var(--color-text-muted);
+      margin-bottom: 16px;
+      font-size: 14px;
+      line-height: 2.1;
+    }
+
+    .about__text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .about__image {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      background: var(--color-bg-white);
+    }
+
+    .about__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (min-width: 768px) {
+      .about__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+      }
+
+      .about__accent {
+        display: block;
+      }
+    }
+
+    /* Menu */
+    .menu {
+      background: var(--color-bg);
+    }
+
+    .menu__header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .menu__grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .menu-featured {
+      background: var(--color-bg-white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .menu-featured:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 48px rgba(42, 36, 32, 0.15);
+    }
+
+    .menu-featured__image {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .menu-featured__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .menu-featured:hover .menu-featured__image img {
+      transform: scale(1.04);
+    }
+
+    .menu-featured__badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--color-accent);
+      color: #fff;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      padding: 6px 14px;
+      border-radius: 100px;
+    }
+
+    .menu-featured__body {
+      padding: 28px 24px;
+    }
+
+    .menu-featured__name {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 4vw, 28px);
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      margin-bottom: 10px;
+    }
+
+    .menu-featured__desc {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+
+    .menu-featured__price {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      color: var(--color-accent);
+      letter-spacing: 0.05em;
+    }
+
+    .menu__subgrid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .menu-card {
+      background: var(--color-bg-white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .menu-card__image {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    .menu-card__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .menu-card:hover .menu-card__image img {
+      transform: scale(1.06);
+    }
+
+    .menu-card__body {
+      padding: 20px;
+    }
+
+    .menu-card__name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .menu-card__desc {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+
+    .menu-card__price {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      color: var(--color-accent);
+      letter-spacing: 0.05em;
+      background: var(--color-accent-light);
+      padding: 4px 12px;
+      border-radius: 100px;
+    }
+
+    @media (min-width: 768px) {
+      .menu__subgrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+
+      .menu-featured__body {
+        padding: 32px;
+      }
+    }
+
+    /* Course */
+    .course {
+      background: var(--color-bg-warm);
+    }
+
+    .course__header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .course__scroll-wrap {
+      margin: 0 -20px;
+      padding: 0 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .course__scroll-wrap::-webkit-scrollbar {
+      display: none;
+    }
+
+    .course__grid {
+      display: flex;
+      gap: 16px;
+      padding-bottom: 8px;
+    }
+
+    .course-card {
+      flex: 0 0 82%;
+      max-width: 320px;
+      scroll-snap-align: center;
+      background: var(--color-bg-white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 2px solid transparent;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .course-card.is-active {
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-card);
+    }
+
+    .course-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .course-card__image {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    .course-card__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .course-card:hover .course-card__image img {
+      transform: scale(1.05);
+    }
+
+    .course-card__badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--color-accent);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      padding: 5px 10px;
+      border-radius: 100px;
+    }
+
+    .course-card__badge--premium {
+      background: var(--color-bg-dark);
+    }
+
+    .course-card__body {
+      padding: 20px 20px 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .course-card__subtitle {
+      font-size: 11px;
+      color: var(--color-accent);
+      letter-spacing: 0.1em;
+      margin-bottom: 4px;
+    }
+
+    .course-card__name {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .course-card__price {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      color: var(--color-accent);
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .course-card__price small {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      font-family: var(--font-sans);
+      font-weight: 300;
+    }
+
+    .course-card__desc {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+      margin-bottom: 12px;
+      flex: 1;
+    }
+
+    .course-card__meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .course-card__meta span {
+      font-size: 11px;
+      color: var(--color-text-muted);
+      background: var(--color-bg);
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .course-card__footer {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .course-card__toggle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--color-border);
+      background: var(--color-bg-white);
+      color: var(--color-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .course-card__toggle:hover {
+      background: var(--color-accent-light);
+      border-color: var(--color-accent);
+    }
+
+    .course-card__toggle.is-open {
+      background: var(--color-accent);
+      color: #fff;
+      border-color: var(--color-accent);
+      transform: rotate(45deg);
+    }
+
+    .course-card__toggle svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .course__panel {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.5s ease, opacity 0.4s ease, margin 0.4s ease;
+      margin-top: 0;
+    }
+
+    .course__panel.is-open {
+      max-height: 1200px;
+      opacity: 1;
+      margin-top: 24px;
+    }
+
+    .course__panel-inner {
+      background: var(--color-bg-white);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(42, 36, 32, 0.06);
+    }
+
+    .course__panel-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+      color: var(--color-text);
+    }
+
+    .course__menu-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .course__menu-list li {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .course__menu-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.65em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--color-accent);
+    }
+
+    .course__panel-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--color-text-muted);
+      margin-bottom: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(42, 36, 32, 0.08);
+    }
+
+    .course__panel-meta span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .course__reserve {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .course__reserve .btn {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .course__detail-link {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .course__detail-link:hover {
+      color: var(--color-accent);
+    }
+
+    @media (min-width: 768px) {
+      .course__scroll-wrap {
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+      }
+
+      .course__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .course-card {
+        flex: none;
+        max-width: none;
+      }
+    }
+
+    /* Scene */
+    .scene {
+      background: var(--color-bg);
+    }
+
+    .scene__header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .scene__grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .scene-card {
+      background: var(--color-bg-white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .scene-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .scene-card__image {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    .scene-card__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .scene-card:hover .scene-card__image img {
+      transform: scale(1.05);
+    }
+
+    .scene-card__content {
+      padding: 24px;
+    }
+
+    .scene-card__tag {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      color: var(--color-accent);
+      background: var(--color-accent-light);
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .scene-card__title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+      color: var(--color-text);
+    }
+
+    .scene-card__desc {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 1.9;
+    }
+
+    @media (min-width: 768px) {
+      .scene__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    /* Instagram */
+    .instagram {
+      background: var(--color-bg);
+    }
+
+    .instagram__header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .instagram__handle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--color-accent);
+      letter-spacing: 0.05em;
+      transition: opacity 0.3s;
+    }
+
+    .instagram__handle:hover {
+      opacity: 0.8;
+    }
+
+    .instagram__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 32px;
+    }
+
+    .instagram__item {
+      position: relative;
+      aspect-ratio: 1;
+      overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .instagram__item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .instagram__item:hover img {
+      transform: scale(1.06);
+    }
+
+    .instagram__more {
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .instagram__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+    }
+
+    /* Access */
+    .access {
+      background: var(--color-bg-warm);
+    }
+
+    .access__grid {
+      display: grid;
+      gap: 40px;
+    }
+
+    .access__map {
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(42, 36, 32, 0.08);
+      box-shadow: var(--shadow-soft);
+      background: var(--color-bg-white);
+    }
+
+    .access__map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .access__info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .access__item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .access__icon {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      color: var(--color-accent);
+      background: var(--color-bg-white);
+    }
+
+    .access__icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .access__label {
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      color: var(--color-accent);
+      margin-bottom: 4px;
+    }
+
+    .access__value {
+      font-size: 14px;
+      color: var(--color-text);
+      line-height: 1.8;
+    }
+
+    .access__value a {
+      color: var(--color-accent);
+      font-weight: 500;
+    }
+
+    @media (min-width: 768px) {
+      .access__grid {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 60px;
+        align-items: start;
+      }
+    }
+
+    .access__details {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .access__detail {
+      border: 1px solid rgba(42, 36, 32, 0.08);
+      border-radius: var(--radius);
+      background: var(--color-bg-white);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .access__detail summary {
+      padding: 16px 20px;
+      font-family: var(--font-serif);
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--color-text);
+      transition: color 0.3s;
+    }
+
+    .access__detail summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .access__detail summary::after {
+      content: '+';
+      font-size: 18px;
+      color: var(--color-accent);
+      transition: transform 0.3s;
+    }
+
+    .access__detail[open] summary::after {
+      content: '−';
+    }
+
+    .access__detail summary:hover {
+      color: var(--color-accent);
+    }
+
+    .access__detail-body {
+      padding: 0 20px 20px;
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 2;
+    }
+
+    .access__detail-body p + p {
+      margin-top: 8px;
+    }
+
+    .access__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .access__tag {
+      font-size: 11px;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      background: var(--color-accent-light);
+      border-radius: 100px;
+      color: var(--color-accent-sub);
+    }
+
+    .access__links {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .footer__logo img {
+      height: 56px;
+      width: auto;
+      margin: 0 auto 16px;
+      display: block;
+      background: #fff;
+      padding: 6px 12px;
+      border-radius: 2px;
+    }
+
+    /* CTA */
+    .cta {
+      background: linear-gradient(135deg, #D4A84B 0%, #E8C878 40%, #C9A35A 100%);
+      text-align: center;
+      padding: 72px 20px;
+    }
+
+    .cta__title {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 5vw, 32px);
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      color: var(--color-bg-dark);
+      margin-bottom: 12px;
+      line-height: 1.6;
+    }
+
+    .cta__sub {
+      font-size: 14px;
+      color: rgba(42, 36, 32, 0.75);
+      margin-bottom: 32px;
+      letter-spacing: 0.05em;
+    }
+
+    .cta .btn-primary {
+      background: var(--color-bg-dark);
+      color: var(--color-text-on-dark);
+      box-shadow: 0 8px 24px rgba(28, 24, 20, 0.25);
+    }
+
+    .cta .btn-primary:hover {
+      background: #2e2824;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--color-bg-white);
+      padding: 40px 20px calc(88px + env(safe-area-inset-bottom));
+      text-align: center;
+      border-top: 1px solid rgba(42, 36, 32, 0.08);
+    }
+
+    .footer__logo {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      letter-spacing: 0.15em;
+      margin-bottom: 16px;
+    }
+
+    .footer__copy {
+      font-size: 11px;
+      color: var(--color-text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* Fixed bottom CTA (mobile) */
+    .fixed-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 99;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(250, 247, 242, 0.97);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(42, 36, 32, 0.08);
+      box-shadow: 0 -4px 24px rgba(42, 36, 32, 0.1);
+    }
+
+    .fixed-cta__inner {
+      display: flex;
+      gap: 10px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .fixed-cta__label {
+      font-size: 10px;
+      color: var(--color-text-muted);
+      text-align: center;
+      margin-bottom: 6px;
+      letter-spacing: 0.1em;
+    }
+
+    .fixed-cta .btn {
+      flex: 1;
+      min-height: 48px;
+      font-size: 13px;
+    }
+
+    .fixed-cta .btn-primary {
+      flex: 1.4;
+    }
+
+    @media (min-width: 768px) {
+      .fixed-cta {
+        display: none;
+      }
+
+      .footer {
+        padding-bottom: 40px;
+      }
+    }
+
+    /* Scroll animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fade-in-delay-1 { transition-delay: 0.1s; }
+    .fade-in-delay-2 { transition-delay: 0.2s; }
+    .fade-in-delay-3 { transition-delay: 0.3s; }
+    .fade-in-delay-4 { transition-delay: 0.4s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .fade-in {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .hero__bg {
+        animation: none;
+        transform: scale(1);
+      }
+
+      .hero__scroll {
+        animation: none;
+      }
+
+      .menu-card:hover,
+      .menu-featured:hover,
+      .course-card:hover,
+      .scene-card:hover .scene-card__image img,
+      .menu-card:hover .menu-card__image img,
+      .menu-featured:hover .menu-featured__image img,
+      .course-card:hover .course-card__image img {
+        transform: none;
+      }
+
+      .course__panel,
+      .course-card__toggle {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo" aria-label="焼肉牛皇 大阪福島">
+        <img src="images/logo.png" alt="焼肉牛皇" width="200" height="64">
+      </a>
+      <nav class="header__nav" aria-label="メインナビゲーション">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#course">Course</a>
+        <a href="#scene">Scene</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#access">Access</a>
+      </nav>
+      <div class="header__cta">
+        <a href="#" class="btn btn-primary" data-link="reservation">ご予約</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ① Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" role="img" aria-label="焼肉のヒーロー画像"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__catch" data-store="catchCopy">気楽上質。</h1>
+        <p class="hero__sub">高級店より気楽に。<br>大衆店より上質に。<br><span data-store="locationName">大阪福島店</span></p>
+        <p class="hero__budget" data-store="budget">夜 7,001〜8,000円</p>
+        <div class="hero__pillars">
+          <span class="hero__pillar">宮崎牛赤身</span>
+          <span class="hero__pillar">和モダン空間</span>
+          <span class="hero__pillar">ネット予約OK</span>
+        </div>
+        <div class="hero__actions">
+          <a href="#" class="btn btn-primary btn-lg" data-link="reservation">ご予約はこちら</a>
+          <a href="#" class="btn btn-outline btn-outline--light btn-lg" data-link="instagram" target="_blank" rel="noopener noreferrer">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.252-.148-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+      <a href="#concept" class="hero__scroll" aria-label="スクロールして続きを見る">
+        <span>SCROLL</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Concept Bar -->
+    <section class="concept-bar" id="concept">
+      <div class="concept-bar__grid">
+        <div class="concept-bar__item fade-in">
+          <div class="concept-bar__icon" aria-hidden="true">&#9670;</div>
+          <p class="concept-bar__title">高級店より気楽に</p>
+          <p class="concept-bar__desc">平均予算 ¥7,000台。気取らず上質なお肉を。</p>
+        </div>
+        <div class="concept-bar__item fade-in fade-in-delay-1">
+          <div class="concept-bar__icon" aria-hidden="true">&#9733;</div>
+          <p class="concept-bar__title">大衆店より上質に</p>
+          <p class="concept-bar__desc">受賞歴ある宮崎牛の赤身だけを厳選。</p>
+        </div>
+        <div class="concept-bar__item fade-in fade-in-delay-2">
+          <div class="concept-bar__icon" aria-hidden="true">&#9825;</div>
+          <p class="concept-bar__title">大切な日に</p>
+          <p class="concept-bar__desc">デート・記念日・会食に最適な空間。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ② About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <p class="about__accent" aria-hidden="true">気楽上質。</p>
+          <div class="about__text fade-in">
+            <p class="section-label">About</p>
+            <h2 class="section-title">牛皇について</h2>
+            <div class="section-divider"></div>
+            <p>内閣総理大臣賞を受賞した宮崎牛の赤身だけを、独自ルートで仕入れる焼肉店。大阪・福島に佇む、和モダンな空間で極上の焼肉体験を。</p>
+            <p>デート、記念日、友人との食事——そんな大切な時間を過ごしたい方のために、私たちは「気楽上質。」という価値を大切にしています。</p>
+            <p>格式張りすぎず、でも手抜きはしない。肉を知り尽くした店主が創る、ちょうどいい上質さで、あなたの特別なひとときを彩ります。</p>
+          </div>
+          <div class="about__image fade-in fade-in-delay-2">
+            <img
+              class="img-bright"
+              src="images/about.png"
+              alt="焼肉牛皇 大阪福島店 スタッフとお客様"
+              loading="lazy"
+              width="800"
+              height="1067"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ③ Menu -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="menu__header section-header--center fade-in">
+          <p class="section-label">Menu</p>
+          <h2 class="section-title">おすすめメニュー</h2>
+          <div class="section-divider"></div>
+          <p class="section-lead"><strong>赤身の旨みが別格。</strong>内閣総理大臣賞受賞の宮崎牛を、こだわりの一品でお届けします。</p>
+        </div>
+        <div class="menu__grid" id="menu-grid">
+          <!-- JSで生成 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ③-b Course -->
+    <section class="section course" id="course">
+      <div class="container">
+        <div class="course__header section-header--center fade-in">
+          <p class="section-label">Course</p>
+          <h2 class="section-title">おすすめコース</h2>
+          <div class="section-divider"></div>
+          <p class="section-lead"><strong>記念日や会食に。</strong>宮崎牛を存分に楽しめる、ドリンク付きコースをご用意しています。</p>
+        </div>
+        <div class="course__scroll-wrap fade-in">
+          <div class="course__grid" id="course-grid"></div>
+        </div>
+        <div class="course__panel" id="course-panel" role="region" aria-labelledby="course-panel-title" hidden>
+          <div class="course__panel-inner" id="course-panel-inner"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ Scene -->
+    <section class="section scene" id="scene">
+      <div class="container">
+        <div class="scene__header section-header--center fade-in">
+          <p class="section-label">Scene</p>
+          <h2 class="section-title">店内のご紹介</h2>
+          <div class="section-divider"></div>
+          <p class="section-lead">あなたの大切な時間に合わせた、<strong>明るく心地よい空間</strong>をご用意しています。</p>
+        </div>
+        <div class="scene__grid" id="scene-grid">
+          <!-- JSで生成 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ Instagram -->
+    <section class="section instagram" id="instagram">
+      <div class="container">
+        <div class="instagram__header section-header--center fade-in">
+          <p class="section-label">Instagram</p>
+          <h2 class="section-title">最新の投稿</h2>
+          <div class="section-divider"></div>
+          <a href="#" class="instagram__handle" data-link="instagram" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.252-.148-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span data-store="instagramHandle">@yakiniku.gyuou</span>
+          </a>
+        </div>
+        <div class="instagram__grid" id="instagram-grid">
+          <!-- JSで生成 -->
+        </div>
+        <div class="instagram__more fade-in">
+          <a href="#" class="btn btn-outline" data-link="instagram" target="_blank" rel="noopener noreferrer">もっと見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ Access -->
+    <section class="section access" id="access">
+      <div class="container">
+        <div class="fade-in section-header--center">
+          <p class="section-label">Access</p>
+          <h2 class="section-title">店舗情報</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="access__grid">
+          <div class="access__map fade-in fade-in-delay-1">
+            <iframe
+              id="map-iframe"
+              title="焼肉牛皇 地図"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="access__info fade-in fade-in-delay-2">
+            <div class="access__item">
+              <div class="access__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>
+                </svg>
+              </div>
+              <div>
+                <p class="access__label">ADDRESS</p>
+                <p class="access__value"><span data-store="postalCode">〒553-0002</span><br><span data-store="address">大阪府大阪市福島区鷺洲２丁目６－２２</span></p>
+              </div>
+            </div>
+            <div class="access__item">
+              <div class="access__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>
+                </svg>
+              </div>
+              <div>
+                <p class="access__label">HOURS</p>
+                <p class="access__value" data-store="hours">火〜金 18:00〜23:00 / 土日祝 17:00〜23:00（料理・ドリンクL.O. 22:00）</p>
+              </div>
+            </div>
+            <div class="access__item">
+              <div class="access__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+                </svg>
+              </div>
+              <div>
+                <p class="access__label">CLOSED</p>
+                <p class="access__value" data-store="closed">月曜日（一部不定休あり）</p>
+              </div>
+            </div>
+            <div class="access__item">
+              <div class="access__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="access__label">TEL</p>
+                <p class="access__value"><a href="tel:0666908157" data-store="phone" data-store-link="phone">06-6690-8157</a></p>
+              </div>
+            </div>
+            <div class="access__item">
+              <div class="access__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>
+                </svg>
+              </div>
+              <div>
+                <p class="access__label">STATION</p>
+                <p class="access__value" data-store="station">JR福島駅 徒歩約8分 / 新福島駅 徒歩約11分 / 阪神福島駅 徒歩約12分</p>
+              </div>
+            </div>
+            <div class="access__item">
+              <div class="access__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <div>
+                <p class="access__label">BUDGET</p>
+                <p class="access__value" data-store="budget">夜 7,001〜8,000円</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="access__details fade-in">
+          <details class="access__detail">
+            <summary>お席情報</summary>
+            <div class="access__detail-body">
+              <p>総席数29席。カウンター席（全11席）と掘りごたつ席をご用意。貸切も承ります（最大29名）。</p>
+              <div class="access__tags">
+                <span class="access__tag">カウンターあり</span>
+                <span class="access__tag">掘りごたつあり</span>
+                <span class="access__tag">貸切可</span>
+              </div>
+            </div>
+          </details>
+          <details class="access__detail">
+            <summary>お支払い</summary>
+            <div class="access__detail-body">
+              <p>クレジットカード（VISA・マスター・アメックス・DINERS・JCB・Discover・銀聯）、電子マネー（楽天Edy・WAON・Suica・PASMO・nanaco・ICOCA・iD・QUICPay・ApplePay）、QRコード決済（PayPay・楽天ペイ・d払い・au PAY・メルペイ・Alipay・WeChat Pay）がご利用いただけます。</p>
+            </div>
+          </details>
+          <details class="access__detail">
+            <summary>その他</summary>
+            <div class="access__detail-body">
+              <p>お子様連れOK。お祝い・サプライズ対応可（事前にお電話にてご相談ください）。全席禁煙（店外に灰皿をご用意）。駐車場はございませんが、近隣のコインパーキングをご利用いただけます。焼酎・日本酒・ワイン充実。</p>
+            </div>
+          </details>
+          <details class="access__detail">
+            <summary>感染症対策</summary>
+            <div class="access__detail-body">
+              <p>換気設備の設置と換気、多数の人が触れる箇所の消毒、備品・卓上設置物の消毒、従業員の頻繁な手洗いを徹底しています。</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="access__links fade-in">
+          <a href="#" class="btn btn-primary" data-link="reservation" target="_blank" rel="noopener noreferrer">ホットペッパーで予約</a>
+          <a href="#" class="btn btn-outline" data-link="hotpepper" target="_blank" rel="noopener noreferrer">店舗情報を見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑦ CTA -->
+    <section class="cta" id="reservation">
+      <h2 class="cta__title fade-in">今夜、宮崎牛を。</h2>
+      <p class="cta__sub fade-in fade-in-delay-1">特別なひとときを、牛皇で。ご予約はお早めに。</p>
+      <a href="#" class="btn btn-primary btn-lg fade-in fade-in-delay-2" data-link="reservation">ご予約はこちら</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__logo">
+      <img src="images/logo.png" alt="焼肉牛皇 大阪福島" width="200" height="56">
+    </div>
+    <p class="footer__copy">&copy; <span id="year"></span> 焼肉牛皇 All Rights Reserved.</p>
+  </footer>
+
+  <!-- Fixed CTA (mobile) -->
+  <div class="fixed-cta" aria-label="予約ボタン">
+    <p class="fixed-cta__label">空席を確認して予約</p>
+    <div class="fixed-cta__inner">
+      <a href="#" class="btn btn-primary" data-link="reservation">ご予約</a>
+      <a href="#" class="btn btn-outline" data-link="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+
+  <script>
+    /* ============================================
+       店舗情報 — ここを編集するだけで全体に反映
+       ============================================ */
+    const STORE_INFO = {
+      name: '焼肉牛皇',
+      locationName: '大阪福島店',
+      catchCopy: '気楽上質。',
+      address: '大阪府大阪市福島区鷺洲２丁目６－２２',
+      postalCode: '〒553-0002',
+      phone: '06-6690-8157',
+      hours: '火〜金 18:00〜23:00 / 土日祝 17:00〜23:00（料理・ドリンクL.O. 22:00）',
+      closed: '月曜日（一部不定休あり）',
+      station: 'JR福島駅 徒歩約8分 / 新福島駅 徒歩約11分 / 阪神福島駅 徒歩約12分',
+      budget: '夜 7,001〜8,000円',
+      reservationUrl: 'https://www.hotpepper.jp/strJ004444348/yoyaku/',
+      hotpepperUrl: 'https://www.hotpepper.jp/strJ004444348/',
+      instagramUrl: 'https://www.instagram.com/yakiniku.gyuou',
+      instagramHandle: '@yakiniku.gyuou',
+      mapEmbedUrl: 'https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E7%A6%8F%E5%B3%B6%E5%8C%BA%E9%B4%BA%E6%B4%B2%EF%BC%92%E4%B8%81%E7%9B%AE%EF%BC%96%EF%BC%8D%EF%BC%92%EF%BC%92&output=embed',
+      websiteUrl: 'https://gyuo-fukushima.owst.jp'
+    };
+
+    /* ============================================
+       メニューデータ — 画像URLを差し替え可能
+       ============================================ */
+    const MENU_ITEMS = [
+      {
+        name: '宮崎牛赤身4種盛り',
+        desc: '宮崎牛の赤身を4種類×4枚ずつ盛り合わせ。仕入れによって内容が変わります。',
+        price: '¥7,500',
+        image: 'images/menu-akami-4.png'
+      },
+      {
+        name: '宮崎牛の赤身',
+        desc: '内閣総理大臣賞受賞の宮崎牛赤身のみを使用。旨みが濃く、脂が甘いのが特徴です。',
+        price: '¥1,980',
+        image: 'images/menu-akami.png'
+      },
+      {
+        name: '宮崎牛トウガラシ',
+        desc: '一頭から2kgほどしか取れない希少部位。赤身の旨みが濃く、キメ細かい肉質が特徴。',
+        price: '¥2,500',
+        image: 'images/menu-togarashi.png'
+      },
+      {
+        name: '牛皇ユッケ',
+        desc: '新鮮な宮崎牛赤身を使用した前菜。卵黄と絡めて、とろける食感をお楽しみください。',
+        price: '店内提供',
+        image: 'images/menu-yukke.png'
+      },
+      {
+        name: '牛皇ラーメン',
+        desc: '焼肉屋が本気で作る名物。食事の締めくくりにぜひ。',
+        price: '¥1,000',
+        image: 'images/menu-ramen.png'
+      }
+    ];
+
+    /* ============================================
+       コースデータ
+       ============================================ */
+    const COURSE_ITEMS = [
+      {
+        id: 'gyuo',
+        name: '牛皇コース',
+        subtitle: '1ドリンク付き',
+        price: '¥10,000',
+        taxNote: '税込',
+        items: 11,
+        guests: '2〜99名',
+        duration: '2時間',
+        desc: '圧倒的人気No.1コース！！焼肉中心の渾身のコース！',
+        badge: 'POPULAR',
+        badgeClass: '',
+        image: 'images/menu-akami-4.png',
+        menu: [
+          '宮崎牛の極上炙りユッケ',
+          'キムチとナムル盛り合わせ',
+          '上塩タン',
+          'お米（京都祇園 八代目儀兵衛）',
+          '宮崎牛の牛すじ煮込',
+          '宮崎牛赤身3種盛り',
+          '厳選上ハラミ',
+          '焼野菜盛り',
+          'ホルモン',
+          '鶏出汁卵スープ',
+          'デザート'
+        ],
+        reservationUrl: 'https://www.hotpepper.jp/strJ004444348/course_cnod02/',
+        detailUrl: 'https://gyuo-fukushima.owst.jp/courses/217643683'
+      },
+      {
+        id: 'goku',
+        name: '極コース',
+        subtitle: '1ドリンク付き',
+        price: '¥12,000',
+        taxNote: '税込',
+        items: 11,
+        guests: '2〜99名',
+        duration: '2時間',
+        desc: '宮崎牛をもう1種、鶏出汁冷麺or名物！牛皇ラーメンを取り入れたコース！！',
+        badge: 'RECOMMENDED',
+        badgeClass: '',
+        image: 'images/hero.png',
+        menu: [
+          '宮崎牛の極上炙りユッケ',
+          'キムチとナムル盛り合わせ',
+          'お米（京都祇園 八代目儀兵衛）',
+          '上塩タン',
+          '宮崎牛の牛すじ煮込',
+          '宮崎牛赤身4種盛り',
+          '厳選上ハラミ',
+          '上ミノ湯引き鬼おろしポン酢',
+          'ホルモン',
+          '鶏出汁冷麺or名物！牛皇ラーメン',
+          'デザート'
+        ],
+        reservationUrl: 'https://www.hotpepper.jp/strJ004444348/course_cnod03/',
+        detailUrl: 'https://gyuo-fukushima.owst.jp/courses/217643684'
+      },
+      {
+        id: 'chogoku',
+        name: '超極コース',
+        subtitle: '1ドリンク付き',
+        price: '¥15,000',
+        taxNote: '税込',
+        items: 13,
+        guests: '2〜99名',
+        duration: '2時間',
+        desc: '極コースをさらに豪華にした牛皇の超贅沢コースです！！',
+        badge: 'PREMIUM',
+        badgeClass: 'course-card__badge--premium',
+        image: 'images/menu-yukke.png',
+        menu: [
+          '宮崎牛の極上炙りユッケ',
+          'キムチとナムル盛り合わせ',
+          '生センマイ',
+          'お米（京都祇園 八代目儀兵衛）',
+          '和牛上塩タン',
+          '宮崎牛の牛すじ煮込',
+          '宮崎牛赤身4種盛り',
+          '上ミノ湯引き鬼おろしポン酢',
+          '宮崎牛の赤身サイコロステーキ',
+          '和牛ハラミ',
+          'ホルモン',
+          '鶏出汁冷麺or名物！牛皇ラーメン',
+          'デザート'
+        ],
+        reservationUrl: 'https://www.hotpepper.jp/strJ004444348/course_cnod04/',
+        detailUrl: 'https://gyuo-fukushima.owst.jp/courses/217643685'
+      }
+    ];
+
+    /* ============================================
+       利用シーンデータ
+       ============================================ */
+    const SCENE_ITEMS = [
+      {
+        tag: 'COUNTER',
+        title: 'デート',
+        desc: '全11席のカウンター席。ライブ感と落ち着きが調和する、特別な夜を。',
+        image: 'images/scene-date.png'
+      },
+      {
+        tag: 'HORIGOTATSU',
+        title: '記念日',
+        desc: '掘りごたつ席でゆったりと。お祝い・サプライズにも対応いたします。',
+        image: 'images/scene-anniversary.png'
+      },
+      {
+        tag: 'PARTY',
+        title: '友人・宴会',
+        desc: '最大29名の貸切対応。歓送迎会や会食にも最適な空間です。',
+        image: 'images/scene-friends.png'
+      }
+    ];
+
+    /* ============================================
+       Instagram投稿データ（仮画像）
+       ============================================ */
+    const INSTAGRAM_POSTS = [
+      { image: 'images/ig-01.png', alt: '牛皇ユッケ' },
+      { image: 'images/ig-02.png', alt: '宮崎牛の赤身' },
+      { image: 'images/ig-03.png', alt: 'カウンター席' },
+      { image: 'images/ig-04.png', alt: '店内の雰囲気' },
+      { image: 'images/ig-05.png', alt: 'カウンター席' },
+      { image: 'images/ig-06.png', alt: '店舗外観' }
+    ];
+
+    /* ============================================
+       初期化
+       ============================================ */
+    function initStoreInfo() {
+      document.querySelectorAll('[data-store]').forEach(el => {
+        const key = el.getAttribute('data-store');
+        if (STORE_INFO[key]) {
+          el.textContent = STORE_INFO[key];
+        }
+      });
+
+      document.querySelectorAll('[data-store-link="phone"]').forEach(el => {
+        el.href = 'tel:' + STORE_INFO.phone.replace(/-/g, '');
+      });
+
+      document.querySelectorAll('[data-link="reservation"]').forEach(el => {
+        el.href = STORE_INFO.reservationUrl;
+        el.target = '_blank';
+        el.rel = 'noopener noreferrer';
+      });
+
+      document.querySelectorAll('[data-link="instagram"]').forEach(el => {
+        el.href = STORE_INFO.instagramUrl;
+      });
+
+      document.querySelectorAll('[data-link="hotpepper"]').forEach(el => {
+        el.href = STORE_INFO.hotpepperUrl;
+      });
+
+      const mapIframe = document.getElementById('map-iframe');
+      if (mapIframe) {
+        mapIframe.src = STORE_INFO.mapEmbedUrl;
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    }
+
+    function renderMenu() {
+      const grid = document.getElementById('menu-grid');
+      const [featured, ...rest] = MENU_ITEMS;
+
+      const featuredHtml = `
+        <article class="menu-featured fade-in">
+          <div class="menu-featured__image">
+            <img src="${featured.image}" alt="${featured.name}" loading="lazy" width="1200" height="675">
+            <span class="menu-featured__badge">SIGNATURE</span>
+          </div>
+          <div class="menu-featured__body">
+            <h3 class="menu-featured__name">${featured.name}</h3>
+            <p class="menu-featured__desc">${featured.desc}</p>
+            <p class="menu-featured__price">${featured.price}</p>
+          </div>
+        </article>
+      `;
+
+      const cardsHtml = rest.map((item, i) => `
+        <article class="menu-card fade-in fade-in-delay-${Math.min(i + 1, 4)}">
+          <div class="menu-card__image">
+            <img src="${item.image}" alt="${item.name}" loading="lazy" width="800" height="600">
+          </div>
+          <div class="menu-card__body">
+            <h3 class="menu-card__name">${item.name}</h3>
+            <p class="menu-card__desc">${item.desc}</p>
+            <p class="menu-card__price">${item.price}</p>
+          </div>
+        </article>
+      `).join('');
+
+      grid.innerHTML = featuredHtml + `<div class="menu__subgrid">${cardsHtml}</div>`;
+    }
+
+    function renderCourses() {
+      const grid = document.getElementById('course-grid');
+      grid.innerHTML = COURSE_ITEMS.map((course, i) => `
+        <article class="course-card fade-in${i > 0 ? ' fade-in-delay-' + Math.min(i, 3) : ''}" data-course-id="${course.id}">
+          <div class="course-card__image">
+            <img src="${course.image}" alt="${course.name}" loading="lazy" width="800" height="600">
+            <span class="course-card__badge ${course.badgeClass}">${course.badge}</span>
+          </div>
+          <div class="course-card__body">
+            <p class="course-card__subtitle">${course.subtitle}</p>
+            <h3 class="course-card__name">${course.name}</h3>
+            <p class="course-card__price">${course.price} <small>（${course.taxNote}）</small></p>
+            <p class="course-card__desc">${course.desc}</p>
+            <div class="course-card__meta">
+              <span>${course.items}品</span>
+              <span>${course.guests}</span>
+            </div>
+            <div class="course-card__footer">
+              <button
+                type="button"
+                class="course-card__toggle"
+                aria-expanded="false"
+                aria-controls="course-panel"
+                aria-label="${course.name}の詳細を見る"
+                data-course-toggle="${course.id}"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderCoursePanel(course) {
+      const panel = document.getElementById('course-panel');
+      const inner = document.getElementById('course-panel-inner');
+
+      inner.innerHTML = `
+        <h3 class="course__panel-title" id="course-panel-title">${course.name}（${course.subtitle}）のコース内容</h3>
+        <ul class="course__menu-list">
+          ${course.menu.map(item => `<li>${item}</li>`).join('')}
+        </ul>
+        <div class="course__panel-meta">
+          <span>${course.items}品</span>
+          <span>${course.guests}</span>
+          <span>滞在 ${course.duration}</span>
+          <span>1ドリンク付き</span>
+          <span>予約締切 来店日当日0時まで</span>
+        </div>
+        <div class="course__reserve">
+          <a href="${course.reservationUrl}" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">このコースで予約する</a>
+          <a href="${course.detailUrl}" class="course__detail-link" target="_blank" rel="noopener noreferrer">コース詳細を見る</a>
+        </div>
+      `;
+
+      panel.hidden = false;
+      requestAnimationFrame(() => {
+        panel.classList.add('is-open');
+      });
+    }
+
+    function resetCourseCardStates() {
+      document.querySelectorAll('.course-card').forEach(card => card.classList.remove('is-active'));
+      document.querySelectorAll('.course-card__toggle').forEach(btn => {
+        btn.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    }
+
+    function closeCoursePanel() {
+      const panel = document.getElementById('course-panel');
+      panel.classList.remove('is-open');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReducedMotion) {
+        panel.hidden = true;
+      } else {
+        panel.addEventListener('transitionend', function onEnd(e) {
+          if (e.propertyName === 'max-height' && !panel.classList.contains('is-open')) {
+            panel.hidden = true;
+            panel.removeEventListener('transitionend', onEnd);
+          }
+        });
+      }
+      resetCourseCardStates();
+    }
+
+    function initCourseAccordion() {
+      let activeCourseId = null;
+
+      document.getElementById('course-grid').addEventListener('click', (e) => {
+        const toggle = e.target.closest('[data-course-toggle]');
+        if (!toggle) return;
+
+        const courseId = toggle.getAttribute('data-course-toggle');
+        const course = COURSE_ITEMS.find(c => c.id === courseId);
+        if (!course) return;
+
+        if (activeCourseId === courseId) {
+          closeCoursePanel();
+          activeCourseId = null;
+          return;
+        }
+
+        resetCourseCardStates();
+
+        activeCourseId = courseId;
+        const card = toggle.closest('.course-card');
+        card.classList.add('is-active');
+        toggle.classList.add('is-open');
+        toggle.setAttribute('aria-expanded', 'true');
+
+        renderCoursePanel(course);
+
+        const panel = document.getElementById('course-panel');
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReducedMotion) {
+          setTimeout(() => {
+            panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }, 100);
+        }
+      });
+    }
+
+    function renderScenes() {
+      const grid = document.getElementById('scene-grid');
+      grid.innerHTML = SCENE_ITEMS.map((item, i) => `
+        <article class="scene-card fade-in${i > 0 ? ' fade-in-delay-' + Math.min(i, 3) : ''}">
+          <div class="scene-card__image">
+            <img class="img-interior" src="${item.image}" alt="${item.title}のシーン" loading="lazy" width="800" height="600">
+          </div>
+          <div class="scene-card__content">
+            <span class="scene-card__tag">${item.tag}</span>
+            <h3 class="scene-card__title">${item.title}</h3>
+            <p class="scene-card__desc">${item.desc}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderInstagram() {
+      const grid = document.getElementById('instagram-grid');
+      grid.innerHTML = INSTAGRAM_POSTS.map((post, i) => {
+        const isInterior = i >= 2;
+        const imgClass = isInterior ? ' class="img-interior"' : '';
+        return `
+        <a href="${STORE_INFO.instagramUrl}" class="instagram__item fade-in${i > 0 ? ' fade-in-delay-' + Math.min(i % 4, 4) : ''}" target="_blank" rel="noopener noreferrer" aria-label="Instagram投稿を見る">
+          <img${imgClass} src="${post.image}" alt="${post.alt}" loading="lazy" width="600" height="600">
+        </a>
+      `;
+      }).join('');
+    }
+
+    /* ============================================
+       スクロールアニメーション
+       ============================================ */
+    function initScrollAnimations() {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReducedMotion) {
+        document.querySelectorAll('.fade-in').forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+      );
+
+      const observeElements = () => {
+        document.querySelectorAll('.fade-in:not(.is-visible)').forEach(el => {
+          observer.observe(el);
+        });
+      };
+
+      observeElements();
+
+      return observer;
+    }
+
+    /* ============================================
+       ヘッダー制御
+       ============================================ */
+    function initHeader() {
+      const header = document.getElementById('header');
+      let ticking = false;
+
+      const updateHeader = () => {
+        if (window.scrollY > 60) {
+          header.classList.add('is-scrolled');
+        } else {
+          header.classList.remove('is-scrolled');
+        }
+        ticking = false;
+      };
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          requestAnimationFrame(updateHeader);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      updateHeader();
+    }
+
+    /* ============================================
+       スムーススクロール（アンカーリンク）
+       ============================================ */
+    function initSmoothScroll() {
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', (e) => {
+          const targetId = anchor.getAttribute('href');
+          if (targetId === '#') return;
+
+          const target = document.querySelector(targetId);
+          if (target) {
+            e.preventDefault();
+            const headerHeight = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-height')) || 64;
+            const top = target.getBoundingClientRect().top + window.scrollY - headerHeight;
+            window.scrollTo({ top, behavior: 'smooth' });
+          }
+        });
+      });
+    }
+
+    /* ============================================
+       DOM Ready
+       ============================================ */
+    document.addEventListener('DOMContentLoaded', () => {
+      initStoreInfo();
+      renderMenu();
+      renderCourses();
+      initCourseAccordion();
+      renderScenes();
+      renderInstagram();
+      initScrollAnimations();
+      initHeader();
+      initSmoothScroll();
+    });
+  </script>
+</body>
+</html>
